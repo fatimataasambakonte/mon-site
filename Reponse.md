@@ -9,11 +9,11 @@ Elle initialise un nouveau dépôt Git dans le dossier courant.
 Elle crée un dossier caché .git/ qui contiendra tout l'historique du projet.
 
 3. Quelle commande permet d'envoyer un projet sur GitHub ?
-bashgit push origin main
+git push origin main
 
 4. Pourquoi utilise-t-on les branches ?
 Les branches permettent de travailler sur une fonctionnalité ou un correctif de manière isolée, sans affecter le code principal (main).
 Plusieurs développeurs peuvent travailler en parallèle, puis fusionner (merge) leur travail.
 
 5. Quelle commande permet de voir l'historique des commits ?
-bashgit log
+git log
